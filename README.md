@@ -19,8 +19,13 @@ Province and district level wind energy feasibility map for Turkiye and Northern
 **[FOXUDOKU](https://github.com/caganaydinoglu/foxudokuforweb)** · [foxudoku.web.app](https://foxudoku.web.app)
 Sudoku with duel and co-op modes, in 14 languages.
 
-**[TradeS](https://github.com/caganaydinoglu/tradesnew)** · (Private)
-Portfolio tracker for stocks, funds, crypto and FX, with an AI assistant.
+
+**[TradeS](https://github.com/caganaydinoglu/tradesnew)** · (Private · Personal project)
+A privately developed, full-stack financial market and portfolio management application, built for personal use. Covers BIST and US equities, mutual funds, cryptocurrencies, FX and commodities, with broker-based portfolio tracking, transaction history, realised/unrealised P&L, performance analytics, maximum drawdown and benchmark comparisons against BIST 100, S&P 500 and gold.
+
+The platform also features a dedicated fund management module, IPO calendar, stock screener, price alerts, portfolio PDF reporting and a persistent market watchlist. TradeS.ai provides context-aware market analysis, configurable AI personas, web-assisted research and user-confirmed portfolio actions.
+
+Built with React, TypeScript, Node.js, Express and Firebase, with cloud synchronization, two-factor authentication, passkey support and an Android application. Developed exclusively for personal use; not a publicly offered financial service or investment advisory platform.
 
 ### Open-source contributions
 
