@@ -4,6 +4,9 @@
 
 ### Projects
 
+**[Diesel vs Generator EV](https://github.com/caganaydinoglu/diesel-vs-generator-ev)** · [live demo](https://caganaydinoglu.github.io/diesel-vs-generator-ev/)
+Interactive comparison of a Euro 6d diesel car and a generator-charged EV: energy efficiency, lifecycle carbon footprint and local air quality.
+
 **[GridCharge Studio](https://github.com/caganaydinoglu/gridcharge-dlm)** · [live demo](https://caganaydinoglu.github.io/gridcharge-dlm/)
 EV charging load-management and solar-integrated transformer feasibility tool.
 
