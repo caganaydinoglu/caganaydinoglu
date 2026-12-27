@@ -4,7 +4,7 @@
 
 ### Projects
 
-**[ControlTrackpad](https://github.com/caganaydinoglu/controltrackpad)**
+**[ControlTrackpad](https://github.com/caganaydinoglu/controltrackpad)** · [download](https://github.com/caganaydinoglu/controltrackpad/releases/latest)
 macOS menu bar app that turns the MacBook trackpad into a control surface while Control is held: volume, brightness, media seek, shortcuts and custom gestures.
 
 **[Diesel vs Generator EV](https://github.com/caganaydinoglu/diesel-vs-generator-ev)** · [live demo](https://caganaydinoglu.github.io/diesel-vs-generator-ev/)
