@@ -42,7 +42,7 @@ Built with React, TypeScript, Node.js, Express and Firebase, with cloud synchron
 
 ### Stack
 
-TypeScript, React, Vite, Tailwind CSS, Node.js, Firebase
+TypeScript, React, Vite, Tailwind CSS, Node.js, Firebase, Swift, SwiftUI, AppKit
 
 
 ### Contact
