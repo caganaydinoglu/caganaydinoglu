@@ -22,8 +22,8 @@ Province and district level solar PV suitability map for Turkiye and Northern Cy
 **[Turkiye Wind Atlas](https://github.com/caganaydinoglu/turkiye-ruzgar-haritasi)** · [live demo](https://caganaydinoglu.github.io/turkiye-ruzgar-haritasi/)
 Province and district level wind energy feasibility map for Turkiye and Northern Cyprus.
 
-**[FOXUDOKU](https://github.com/caganaydinoglu/foxudokuforweb)** · [foxudoku.web.app](https://foxudoku.web.app)
-Sudoku with duel and co-op modes, in 14 languages.
+**[FOXUDOKU](https://github.com/caganaydinoglu/foxudoku)** · [play](https://foxudoku.web.app) · [download APK](https://github.com/caganaydinoglu/foxudoku/releases/latest)
+Ad-free, fox-themed Sudoku PWA with live duel and co-op rooms, a 50-lesson Sudoku Academy, streaks, 57 achievements and an in-game economy — in 14 languages, on phone, desktop and offline. Ships as an installable PWA and a signed Android app (TWA) with in-app update checks; TypeScript, React and Firebase, 300+ automated tests, auto-deploy via GitHub Actions.
 
 
 **[TradeS](https://github.com/caganaydinoglu/tradesnew)** · (Private · Personal project)
