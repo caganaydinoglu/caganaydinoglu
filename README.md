@@ -23,8 +23,9 @@ Province and district level solar PV suitability map for Turkiye and Northern Cy
 Province and district level wind energy feasibility map for Turkiye and Northern Cyprus.
 
 **[FOXUDOKU](https://github.com/caganaydinoglu/foxudoku)** · [play](https://foxudoku.web.app) · [download APK](https://github.com/caganaydinoglu/foxudoku/releases/latest)
-Ad-free, fox-themed Sudoku PWA with live duel and co-op rooms, a 50-lesson Sudoku Academy, streaks, 57 achievements and an in-game economy — in 14 languages, on phone, desktop and offline. Ships as an installable PWA and a signed Android app (TWA) with in-app update checks; TypeScript, React and Firebase, 300+ automated tests, auto-deploy via GitHub Actions.
+Ad-free, fox-themed Sudoku PWA with live duel and co-op rooms, a 50-lesson Sudoku Academy, streaks, 57 achievements and an in-game economy — fully localised into **14 languages** (Turkish, English, German, Spanish, French, Italian, Portuguese, Dutch, Polish, Russian, Arabic, Japanese, Korean, Chinese) and playable on phone, desktop and offline.
 
+Built from scratch with TypeScript, React and Firebase — about **23,000 lines of code** (16,000 lines of app code, 3,500 lines of automated tests, plus styles and tooling) and a further **22,000 lines of translation strings**. Ships as an installable PWA and a signed Android app (TWA) with in-app update checks, and deploys automatically via GitHub Actions.
 
 **[TradeS](https://github.com/caganaydinoglu/tradesnew)** · (Private · Personal project)
 A privately developed, full-stack financial market and portfolio management application with **70,812 lines of code (LOC)**, built for personal use. Covers BIST and US equities, mutual funds, cryptocurrencies, FX and commodities, with broker-based portfolio tracking, transaction history, realised/unrealised P&L, performance analytics, maximum drawdown and benchmark comparisons against BIST 100, S&P 500 and gold.
